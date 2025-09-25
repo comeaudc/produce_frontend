@@ -4,7 +4,7 @@ export default function ProductRow({ name, price, stocked }) {
   return (
     <tr>
       <td style={style}>{name}</td>
-      <td>{price}</td>
+      <td>$ {price}</td>
     </tr>
   );
 }

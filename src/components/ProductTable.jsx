@@ -1,8 +1,7 @@
 import ProductCategoryRow from "./ProductCategoryRow";
 import ProductRow from "./ProductRow";
-import produce from "../utilities/data.mjs";
 
-export default function ProductTable({ formData }) {
+export default function ProductTable({ formData, produce }) {
   let rows = [];
   let prevCat = null;
 
